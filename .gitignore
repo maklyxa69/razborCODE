@@ -220,4 +220,11 @@ marimo/_lsp/
 __marimo__/
 
 # Streamlit
-.streamlit/secrets.toml
+.streamlit/secrets.tomltools/
+results/
+build/
+dist/
+*.exe
+*.spec
+.idea/
+.venv/
